@@ -1,11 +1,6 @@
 #!/bin/bash
 
-
-echo "================================"
-echo "     APPLICATION HEALTH CHECK"
-echo "================================"
-
-missing=0
+missing=0           
 checked=0
 found=0
 
